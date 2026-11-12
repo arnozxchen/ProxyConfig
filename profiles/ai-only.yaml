@@ -1,0 +1,14 @@
+# Clash Verge 订阅级扩展覆写配置。
+# 托管后，将下面的 YOUR_GITHUB_USER 和 YOUR_REPOSITORY 替换为实际值。
+rule-providers:
+  ai-global:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/YOUR_GITHUB_USER/YOUR_REPOSITORY/main/rules/ai-global.yaml
+    path: ./ruleset/ai-global.yaml
+    interval: 86400
+
+rules:
+  - RULE-SET,ai-global,节点选择
+  - MATCH,DIRECT
