@@ -1,0 +1,552 @@
+# 香港可用性标记依据 2026-11-13 核实的官方资料。
+# [部分可用] 表示产品、套餐或模型存在地区差异。
+# [本地可用，云端待核实] 表示已确认本地运行能力，本组域名对应的联网服务仍待核实。
+# [待核实] 表示尚未完成香港地区资格、登录、付费或 API 可用性验证。
+# [需要完全代理] 为本文件的分流标记，相关云端服务的官方支持名单未包含香港。
+# 账户和地区使用资格仍按各厂商条款判断。
+# 香港 AI 分流规则，基于 ai-global.yaml
+# AI Proxy Rules - Global AI Providers
+# Aggregated global AI provider rules.
+# https://github.com/VPSDance/ai-proxy-rules
+
+payload:
+  # Amazon Q Developer / Core [部分可用]
+  # 香港 AWS 区域支持 Free tier 的部分场景，套餐和功能有差异。
+  # 依据（2026-11-13） https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/regions.html
+  - DOMAIN,aws-language-servers.us-east-1.amazonaws.com
+  - DOMAIN,aws-toolkit-language-servers.amazonaws.com
+  - DOMAIN,client-telemetry.us-east-1.amazonaws.com
+  - DOMAIN,codewhisperer.us-east-1.amazonaws.com
+  - DOMAIN,cognito-identity.us-east-1.amazonaws.com
+  - DOMAIN,idetoolkits-hostedfiles.amazonaws.com
+  - DOMAIN,idetoolkits.amazonwebservices.com
+  - DOMAIN,q-developer-integration.us-east-1.api.aws
+  - DOMAIN-SUFFIX,aws.dev
+  - DOMAIN-SUFFIX,awsapps.com
+  - DOMAIN-SUFFIX,awsstatic.com
+  - DOMAIN-SUFFIX,console.aws.a2z.com
+  - DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com
+  - DOMAIN-SUFFIX,q.us-east-1.amazonaws.com
+  - DOMAIN-SUFFIX,sso.amazonaws.com
+
+  # Anthropic / Core [需要完全代理]
+  # Claude 云端服务的官方支持地区名单未包含香港。
+  # 依据（2026-11-13） https://www.anthropic.com/legal/supported-regions
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,anthropic.com.cn
+  - DOMAIN-SUFFIX,antspace.dev
+  - DOMAIN-SUFFIX,clau.de
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,claude.app
+  - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,claude.new
+  - DOMAIN-SUFFIX,claude.site
+  - DOMAIN-SUFFIX,claudemcpclient.com
+  - DOMAIN-SUFFIX,claudemcpcontent.com
+  - DOMAIN-SUFFIX,claudepages.dev
+  - DOMAIN-SUFFIX,claudestudio.com
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  - DOMAIN-SUFFIX,modelcontextprotocol.com
+  - DOMAIN-SUFFIX,modelcontextprotocol.io
+  - DOMAIN-SUFFIX,modelcontextprotocol.net
+  - DOMAIN-SUFFIX,modelcontextprotocol.org
+  - PROCESS-NAME,Claude
+  - PROCESS-NAME,Claude.exe
+  - PROCESS-NAME,claude
+  - PROCESS-NAME,claude.exe
+  - PROCESS-NAME,cowork-svc.exe
+
+  # Anthropic / Network [需要完全代理]
+  - IP-CIDR,160.79.104.0/21,no-resolve
+  - IP-CIDR6,2607:6bc0::/32,no-resolve
+  - IP-ASN,399358,no-resolve
+
+  # Anthropic / Third-Party [需要完全代理]
+  - DOMAIN,anthropic-com.ghost.io
+  - DOMAIN,anthropic.auth0.com
+  - DOMAIN,anthropic.com.cdn.cloudflare.net
+  - DOMAIN,browser-intake-us5-datadoghq.com
+  - DOMAIN,cdn.growthbook.io
+  - DOMAIN,cdn.usefathom.com
+  - DOMAIN,servd-anthropic-website.b-cdn.net
+  - DOMAIN,storage.googleapis.com
+  - DOMAIN-SUFFIX,ant.dev
+  - DOMAIN-SUFFIX,anthropic.team
+  - DOMAIN-SUFFIX,chatbotclaude.com
+  - DOMAIN-SUFFIX,claude.dev
+  - DOMAIN-SUFFIX,claudeacademy.com
+  - DOMAIN-SUFFIX,intercom.io
+  - DOMAIN-SUFFIX,intercomcdn.com
+  - DOMAIN-SUFFIX,interface.feedback
+  - DOMAIN-SUFFIX,lcicat.org
+  - DOMAIN-SUFFIX,lcicollections.org
+  - DOMAIN-SUFFIX,mcpservertest.online
+  - DOMAIN-SUFFIX,muthos.com
+  - DOMAIN-SUFFIX,sentry.io
+  - DOMAIN-SUFFIX,sillylittleguy.org
+  - DOMAIN-SUFFIX,statsigapi.net
+  - DOMAIN-KEYWORD,datadog
+  - DOMAIN-KEYWORD,sentry
+  - DOMAIN-KEYWORD,sift
+
+  # Augment Code / Core [待核实]
+  - DOMAIN-SUFFIX,augmentcode.com
+  - PROCESS-NAME,Augment
+  - PROCESS-NAME,Augment.exe
+  - PROCESS-NAME,augment
+
+  # Black Forest Labs / Core [待核实]
+  - DOMAIN-SUFFIX,bfl.ai
+
+  # Bolt.new / Core [待核实]
+  - DOMAIN-SUFFIX,bolt.new
+
+  # ByteDance AI / Core [待核实]
+  - DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
+  - DOMAIN-SUFFIX,bytegate-sg.byteintlapi.com
+  - DOMAIN-SUFFIX,byteoversea.com
+  - DOMAIN-SUFFIX,cici.com
+  - DOMAIN-SUFFIX,ciciai.com
+  - DOMAIN-SUFFIX,ciciaicdn.com
+  - DOMAIN-SUFFIX,coze.com
+  - DOMAIN-SUFFIX,lf3-static.bytednsdoc.com
+  - DOMAIN-SUFFIX,marscode.com
+  - DOMAIN-SUFFIX,sf16-short-sg.bytedapm.com
+  - DOMAIN-SUFFIX,starling.zijieapi.com
+  - DOMAIN-SUFFIX,trae-api-sg.mchost.guru
+  - DOMAIN-SUFFIX,trae.ai
+  - DOMAIN-SUFFIX,tron-sg.bytelemon.com
+
+  # Cerebras / Core [待核实]
+  - DOMAIN-SUFFIX,cerebras.ai
+
+  # Character.AI / Core [待核实]
+  - DOMAIN-SUFFIX,character.ai
+
+  # Chutes / Core [待核实]
+  - DOMAIN-SUFFIX,chutes.ai
+
+  # Civitai / Core [待核实]
+  - DOMAIN-SUFFIX,civitai.com
+
+  # Cline / Core [待核实]
+  - DOMAIN-SUFFIX,cline.bot
+
+  # ClipDrop / Core [待核实]
+  - DOMAIN-SUFFIX,clipdrop.co
+
+  # Cloudflare AI / Core [待核实]
+  - DOMAIN,api.cloudflare.com
+  - DOMAIN-SUFFIX,ai.cloudflare.com
+
+  # CodeRabbit / Core [待核实]
+  - DOMAIN-SUFFIX,coderabbit.ai
+
+  # Cohere / Core [待核实]
+  - DOMAIN-SUFFIX,cohere.ai
+  - DOMAIN-SUFFIX,cohere.com
+
+  # ComfyUI / Core [待核实]
+  - DOMAIN-SUFFIX,comfy.org
+  - DOMAIN-SUFFIX,comfyregistry.org
+
+  # Command Code / Core [待核实]
+  - DOMAIN-SUFFIX,commandcode.ai
+
+  # Continue / Core [本地可用，云端待核实]
+  # 支持接入本地模型；本组 continue.dev 域名的账号和云端服务香港直连可用性待核实。
+  # 依据（2026-11-13） https://docs.continue.dev/customize/model-providers/overview
+  - DOMAIN-SUFFIX,continue.dev
+
+  # Copilot / Core [部分可用]
+  # Microsoft Copilot 支持香港；本组还包含 GitHub Copilot，具体模型需分别核对。
+  # 依据（2026-11-13） https://support.microsoft.com/en-au/microsoft-copilot/supported-regions-and-languages-in-microsoft-copilot
+  - DOMAIN,location.microsoft.com
+  - DOMAIN,odc.officeapps.live.com
+  - DOMAIN-SUFFIX,copilot.microsoft.com
+  - DOMAIN-SUFFIX,githubcopilot.com
+
+  # Copilot / Third-Party [部分可用]
+  - DOMAIN,api.msn.com
+  - DOMAIN,api.statsig.com
+  - DOMAIN,assets.msn.com
+  - DOMAIN,browser-intake-datadoghq.com
+  - DOMAIN,copilot-proxy.githubusercontent.com
+  - DOMAIN,copilot-workspace.githubnext.com
+  - DOMAIN,copilotprodattachments.blob.core.windows.net
+  - DOMAIN,gateway.bingviz.microsoft.net
+  - DOMAIN,gateway.bingviz.microsoftapp.net
+  - DOMAIN,in.appcenter.ms
+  - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+  - DOMAIN,self.events.data.microsoft.com
+  - DOMAIN,static.cloudflareinsights.com
+  - DOMAIN,sydney.bing.com
+  - DOMAIN-SUFFIX,algolia.net
+  - DOMAIN-SUFFIX,api.microsoftapp.net
+  - DOMAIN-SUFFIX,auth0.com
+  - DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
+  - DOMAIN-SUFFIX,challenges.cloudflare.com
+  - DOMAIN-SUFFIX,client-api.arkoselabs.com
+  - DOMAIN-SUFFIX,edgeservices.bing.com
+  - DOMAIN-SUFFIX,events.statsigapi.net
+  - DOMAIN-SUFFIX,featuregates.org
+  - DOMAIN-SUFFIX,identrust.com
+  - DOMAIN-SUFFIX,launchdarkly.com
+  - DOMAIN-SUFFIX,observeit.net
+  - DOMAIN-SUFFIX,segment.io
+  - DOMAIN-SUFFIX,stripe.com
+  - IP-ASN,14061,no-resolve
+
+  # CrewAI / Core [待核实]
+  - DOMAIN-SUFFIX,crewai.com
+
+  # Cursor / Core [部分可用]
+  # 模型供应商会按地区限制部分模型，具体可用模型以账号显示为准。
+  # 依据（2026-11-13） https://prod.cursor.com/help/security-and-privacy/regions
+  - DOMAIN-SUFFIX,cursor-cdn.com
+  - DOMAIN-SUFFIX,cursor.com
+  - DOMAIN-SUFFIX,cursor.sh
+  - DOMAIN-SUFFIX,cursorapi.com
+  - DOMAIN-SUFFIX,cursorvm.com
+  - PROCESS-NAME,Cursor
+  - PROCESS-NAME,Cursor.exe
+  - PROCESS-NAME,cursor
+
+  # DeepInfra / Core [待核实]
+  - DOMAIN-SUFFIX,deepinfra.com
+
+  # Descript / Core [待核实]
+  - DOMAIN-SUFFIX,descript.com
+
+  # Devin / Core [待核实]
+  # 部分 Devin Security 功能采用受地区限制的模型；本组其他 Devin 功能在香港的可用范围待核实。
+  # 依据（2026-11-13） https://cognition.com/legal/devin-security-supported-regions
+  - DOMAIN-SUFFIX,devin.ai
+
+  # Dia Browser / Core [待核实]
+  - DOMAIN-SUFFIX,diabrowser.com
+  - DOMAIN-SUFFIX,diabrowser.engineering
+
+  # Dify / Core [待核实]
+  # 支持自部署和接入外部模型；本组 dify.ai 覆盖 Dify Cloud，香港登录、付费和云端模型可用性待核实。
+  # 依据（2026-11-13） https://docs.dify.ai/en/cloud/use-dify/workspace/model-providers
+  - DOMAIN-SUFFIX,dify.ai
+
+  # DuckDuckGo AI / Core [部分可用]
+  # 免费版与付费版需区分；官方付费订阅地区名单未包含香港。
+  # 依据（2026-11-13） https://duckduckgo.com/duckduckgo-help-pages/privacy-pro
+  - DOMAIN-SUFFIX,duck.ai
+
+  # Eigent / Core [待核实]
+  - DOMAIN-SUFFIX,eigent.ai
+
+  # Factory / Core [待核实]
+  - DOMAIN-SUFFIX,factory.ai
+
+  # Fireworks AI / Core [待核实]
+  # 此前查阅的条款未单独列出香港禁用；香港注册、付费和实际 API 调用资格待核实。
+  # 依据（2026-11-13） https://fireworks.ai/terms-of-service
+  - DOMAIN-SUFFIX,fireworks.ai
+
+  # Gamma / Core [待核实]
+  - DOMAIN-SUFFIX,gamma.app
+
+  # Genspark / Core [待核实]
+  - DOMAIN-SUFFIX,genspark.ai
+
+  # Google AI / Core [部分可用]
+  # Gemini 网页和应用专属规则已移除；本组仍含 AI Studio、Gemini API、Antigravity 等，需按产品核对。
+  # 依据（2026-11-13） https://aistudio.google.com/docs/available-regions
+  - DOMAIN-SUFFIX,ai.google.dev
+  - DOMAIN-SUFFIX,ai.studio
+  - DOMAIN-SUFFIX,aistudio.google.com
+  - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN-SUFFIX,antigravity.google.com
+  - DOMAIN-SUFFIX,deepmind.com
+  - DOMAIN-SUFFIX,deepmind.google
+  - DOMAIN-SUFFIX,generativeai.google
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com
+  - DOMAIN-SUFFIX,notebooklm.google
+  - DOMAIN-SUFFIX,notebooklm.google.com
+  - PROCESS-NAME,Antigravity
+  - PROCESS-NAME,Antigravity.exe
+  - PROCESS-NAME,antigravity
+
+  # Google AI / Third-Party [部分可用]
+  - DOMAIN,alkalicore-pa.clients6.google.com
+  - DOMAIN,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN,antigravity-pa.googleapis.com
+  - DOMAIN,antigravity.googleapis.com
+  - DOMAIN,appsgenaiserver-pa.clients.google.com
+  - DOMAIN,appsgenaiserver-pa.clients6.google.com
+  - DOMAIN,appsgenaiserver-pa.googleapis.com
+  - DOMAIN,cloudaicompanion.googleapis.com
+  - DOMAIN,cloudcode-pa.googleapis.com
+  - DOMAIN,daily-cloudcode-pa.googleapis.com
+  - DOMAIN,notebooklm-pa.googleapis.com
+  - DOMAIN,notebooklm.googleapis.com
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
+  - DOMAIN-SUFFIX,aicode.googleapis.com
+  - DOMAIN-SUFFIX,aida.googleapis.com
+  - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+  - DOMAIN-SUFFIX,antigravity-unleash.goog
+  - DOMAIN-SUFFIX,flow.google
+  - DOMAIN-SUFFIX,flow.google.com
+  - DOMAIN-SUFFIX,geller-pa.googleapis.com
+  - DOMAIN-SUFFIX,jules.google
+  - DOMAIN-SUFFIX,jules.google.com
+  - DOMAIN-SUFFIX,labs.google
+  - DOMAIN-SUFFIX,labs.google.com
+  - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
+  - DOMAIN-SUFFIX,makersuite.google.com
+  - DOMAIN-SUFFIX,notebook.google
+  - DOMAIN-SUFFIX,notebook.google.com
+  - DOMAIN-SUFFIX,opal.google
+  - DOMAIN-SUFFIX,opal.google.com
+  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+  - DOMAIN-SUFFIX,stitch.withgoogle.com
+
+  # Groq / Core [待核实]
+  - DOMAIN-SUFFIX,groq.com
+
+  # H2O.ai / Core [待核实]
+  - DOMAIN-SUFFIX,h2o.ai
+
+  # Hermes Agent / Core [待核实]
+  - DOMAIN-SUFFIX,hermes-agent.nousresearch.com
+
+  # HeyGen / Core [待核实]
+  - DOMAIN-SUFFIX,heygen.com
+
+  # Ideogram / Core [待核实]
+  - DOMAIN-SUFFIX,ideogram.ai
+
+  # Inflection / Pi / Core [待核实]
+  - DOMAIN-SUFFIX,inflection.ai
+  - DOMAIN-SUFFIX,pi.ai
+
+  # Jasper / Core [待核实]
+  - DOMAIN-SUFFIX,jasper.ai
+
+  # JetBrains AI / Core [需要完全代理]
+  # JetBrains AI 云端服务的官方许可地区名单未包含香港。
+  # 依据（2026-11-13） https://www.jetbrains.com/legal/docs/terms/jetbrains-ai/service-territory/
+  - DOMAIN-SUFFIX,grazie.ai
+  - DOMAIN-SUFFIX,grazie.aws.intellij.net
+  - DOMAIN-SUFFIX,jetbrains.ai
+
+  # Kilo / Core [待核实]
+  - DOMAIN-SUFFIX,kilo.ai
+  - DOMAIN-SUFFIX,kilo.codes
+
+  # Kiro / Core [部分可用]
+  # 香港可购买付费方案，具体模型可用性仍受国家或地区限制。
+  # 依据（2026-11-13） https://kiro.dev/docs/cli/models/
+  - DOMAIN-SUFFIX,kiro.dev
+
+  # LangChain / Core [本地可用，云端待核实]
+  # 开源框架可本地运行，模型访问取决于供应商；本组 langchain.com 还覆盖 LangSmith，香港账号和接口可用性待核实。
+  # 依据（2026-11-13） https://docs.langchain.com/oss/python/langchain/overview
+  - DOMAIN-SUFFIX,langchain.com
+
+  # Leonardo AI / Core [待核实]
+  - DOMAIN-SUFFIX,leonardo.ai
+
+  # LMArena / Core [待核实]
+  - DOMAIN-SUFFIX,lmarena.ai
+
+  # LM Studio / Core [本地可用，云端待核实]
+  # 支持本地推理；本组 lmstudio.ai 域名的下载、账号及联网功能香港直连可用性待核实。
+  # 依据（2026-11-13） https://lmstudio.ai/docs/app
+  - DOMAIN-SUFFIX,lmstudio.ai
+
+  # Lovable / Core [待核实]
+  - DOMAIN-SUFFIX,lovable.dev
+
+  # Lovart / Core [待核实]
+  - DOMAIN-SUFFIX,lovart.ai
+
+  # Luma AI / Core [待核实]
+  - DOMAIN-SUFFIX,lumalabs.ai
+
+  # Manus / Core [待核实]
+  - DOMAIN-SUFFIX,manus.im
+  - DOMAIN-SUFFIX,manuscdn.com
+
+  # Meta AI / Core [待核实]
+  - DOMAIN,ai.developer.meta.com
+  - DOMAIN,ai.meta.com
+  - DOMAIN,aidemos.meta.com
+  - DOMAIN,developer.meta.com
+  - DOMAIN,llama.developer.meta.com
+  - DOMAIN-SUFFIX,atmeta.com
+  - DOMAIN-SUFFIX,llama.com
+  - DOMAIN-SUFFIX,llamameta.net
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,metaaiusercontent.com
+  - DOMAIN-SUFFIX,metaaivm.com
+  - DOMAIN-SUFFIX,muse.ai
+
+  # Midjourney / Core [待核实]
+  - DOMAIN-SUFFIX,midjourney.com
+
+  # Mistral AI / Core [待核实]
+  - DOMAIN-SUFFIX,mistral.ai
+
+  # Novita AI / Core [待核实]
+  - DOMAIN-SUFFIX,novita.ai
+
+  # Ollama / Core [本地可用，云端待核实]
+  # 支持本地推理；本组 ollama.com 同时提供模型下载和云端 API，香港云端服务资格待核实。
+  # 依据（2026-11-13） https://docs.ollama.com/cloud
+  - DOMAIN-SUFFIX,ollama.com
+
+  # OpenAI / Core [需要完全代理]
+  # ChatGPT 官方支持地区名单未包含香港；本组同时覆盖 Codex、Sora 和相关接口。
+  # 依据（2026-11-13） https://help.openai.com/en/articles/7947663-chatgpt-supported-countries
+  - DOMAIN-SUFFIX,ai.com
+  - DOMAIN-SUFFIX,chat.com
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,chatgpt.livekit.cloud
+  - DOMAIN-SUFFIX,crixet.com
+  - DOMAIN-SUFFIX,oaistatic.com
+  - DOMAIN-SUFFIX,oaiusercontent.com
+  - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+  - DOMAIN-SUFFIX,openaicom.imgix.net
+  - DOMAIN-SUFFIX,sora.com
+  - DOMAIN-KEYWORD,chatgpt-async-webps-prod
+  - DOMAIN-KEYWORD,openai
+  - PROCESS-NAME,ChatGPT
+  - PROCESS-NAME,ChatGPT.exe
+  - PROCESS-NAME,Codex
+  - PROCESS-NAME,Codex.exe
+  - PROCESS-NAME,chatgpt
+  - PROCESS-NAME,codex
+
+  # OpenAI / Network [需要完全代理]
+  - IP-CIDR,199.47.142.0/23,no-resolve
+  - IP-CIDR,24.199.123.28/32,no-resolve
+  - IP-CIDR,64.23.132.171/32,no-resolve
+  - IP-CIDR6,2604:f20::/32,no-resolve
+  - IP-ASN,401518,no-resolve
+
+  # OpenAI / Third-Party [需要完全代理]
+  - DOMAIN,openai-api.arkoselabs.com
+  - DOMAIN,openaiassets.blob.core.windows.net
+  - DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+  - DOMAIN,openaicomproductionae4b.blob.core.windows.net
+  - DOMAIN,production-openaicom-storage.azureedge.net
+  - DOMAIN-SUFFIX,api.statsig.com
+  - DOMAIN-SUFFIX,chatgpt.site
+  - DOMAIN-SUFFIX,host.livekit.cloud
+  - DOMAIN-SUFFIX,oaistatsig.com
+  - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
+  - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,turn.livekit.cloud
+  - DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
+
+  # OpenArt / Core [待核实]
+  - DOMAIN-SUFFIX,openart.ai
+
+  # OpenClaw / Core [待核实]
+  - DOMAIN-SUFFIX,openclaw.ai
+
+  # OpenCode / Core [待核实]
+  - DOMAIN-SUFFIX,opencode.ai
+
+  # OpenRouter / Core [部分可用]
+  # 模型按供应商的国家或地区限制分别开放，香港可用模型和账号资格需逐项确认。
+  # 依据（2026-11-13） https://openrouter.ai/terms
+  - DOMAIN-SUFFIX,openrouter.ai
+
+  # Otter.ai / Core [待核实]
+  - DOMAIN-SUFFIX,otter.ai
+
+  # Phind / Core [待核实]
+  - DOMAIN-SUFFIX,phind.com
+
+  # Pika / Core [待核实]
+  - DOMAIN-SUFFIX,pika.art
+
+  # Qoder / Core [待核实]
+  - DOMAIN-SUFFIX,qoder.com
+
+  # Recraft / Core [待核实]
+  - DOMAIN-SUFFIX,recraft.ai
+
+  # Replicate / Core [待核实]
+  - DOMAIN-SUFFIX,replicate.com
+  - DOMAIN-SUFFIX,replicate.delivery
+
+  # Replit / Core [待核实]
+  - DOMAIN-SUFFIX,repl.co
+  - DOMAIN-SUFFIX,repl.it
+  - DOMAIN-SUFFIX,replit.app
+  - DOMAIN-SUFFIX,replit.com
+  - DOMAIN-SUFFIX,replit.dev
+
+  # Runway / Core [待核实]
+  - DOMAIN-SUFFIX,runway.com
+  - DOMAIN-SUFFIX,runwayml.com
+
+  # Sourcegraph / Core [待核实]
+  - DOMAIN-SUFFIX,ampcode.com
+  - DOMAIN-SUFFIX,ampworkers.com
+  - DOMAIN-SUFFIX,cody.dev
+  - DOMAIN-SUFFIX,sourcegraph.com
+
+  # Stability AI / Core [待核实]
+  - DOMAIN-SUFFIX,stability.ai
+
+  # Suno / Core [待核实]
+  - DOMAIN-SUFFIX,suno.ai
+  - DOMAIN-SUFFIX,suno.com
+
+  # Synthesia / Core [待核实]
+  - DOMAIN-SUFFIX,synthesia.io
+
+  # Tabnine / Core [待核实]
+  - DOMAIN-SUFFIX,tabnine.com
+
+  # Together AI / Core [待核实]
+  - DOMAIN-SUFFIX,together.ai
+  - DOMAIN-SUFFIX,together.xyz
+
+  # Udio / Core [待核实]
+  - DOMAIN-SUFFIX,udio.com
+
+  # v0 / Core [待核实]
+  - DOMAIN-SUFFIX,v0.app
+  - DOMAIN-SUFFIX,v0.dev
+
+  # Windsurf / Core [待核实]
+  - DOMAIN-SUFFIX,codeium.com
+  - DOMAIN-SUFFIX,codeiumdata.com
+  - DOMAIN-SUFFIX,windsurf.build
+  - DOMAIN-SUFFIX,windsurf.com
+  - PROCESS-NAME,Windsurf
+  - PROCESS-NAME,Windsurf.exe
+  - PROCESS-NAME,windsurf
+
+  # xAI / Core [待核实]
+  # 官方已确认 X 内 Grok 在 X 可用地区提供；本组独立 Grok、x.ai API 等香港可用范围待核实。
+  # 依据（2026-11-13） https://help.x.com/en/using-x/about-grok
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,grok.x.com
+  - DOMAIN-SUFFIX,grokbot.com
+  - DOMAIN-SUFFIX,grokipedia.com
+  - DOMAIN-SUFFIX,x.ai
+
+  # You.com / Core [待核实]
+  - DOMAIN-SUFFIX,you.com
+
+  # YouMind / Core [待核实]
+  - DOMAIN-SUFFIX,youmind.ai
+  - DOMAIN-SUFFIX,youmind.com
+  - DOMAIN-SUFFIX,youmind.site
+
+  # Zed / Core [待核实]
+  # 支持托管模型、自带 API 和本地模型等路径；本组 zed.dev 的香港云端服务及模型可用性待核实。
+  # 依据（2026-11-13） https://zed.dev/docs/ai/llm-providers
+  - DOMAIN-SUFFIX,zed.dev

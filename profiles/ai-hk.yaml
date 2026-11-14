@@ -1,0 +1,13 @@
+# Clash Verge 订阅级扩展覆写配置，适用于香港网络。
+rule-providers:
+  ai-hk:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/arnozxchen/ProxyConfig/main/rules/ai-hk.yaml
+    path: ./ruleset/ai-hk.yaml
+    interval: 86400
+
+rules:
+  - RULE-SET,ai-hk,节点选择
+  - MATCH,DIRECT

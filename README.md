@@ -57,3 +57,13 @@ git push -u origin main
 该扩展会整体替换目标订阅的规则列表。请确认当前订阅包含名为 `节点选择` 的策略组。云端规则每 86400 秒检查更新一次。
 
 接入后，每次修改规则并提交，再运行 `git push` 发布更新。
+
+## 香港配置 ai-hk
+
+`rules/ai-hk.yaml` 基于原始 349 条规则，移除 Adobe Firefly、ElevenLabs、Perplexity、Poe、Hugging Face、Grammarly 以及 Gemini 网页和应用专属规则，共移除 22 条，保留 327 条规则。文件内注释标明各组已核实的香港可用范围及待核实状态。两份规则文件可分别维护。
+
+`profiles/ai-hk.yaml` 引用本仓库 main 分支的香港规则集。命中后走 `节点选择`，其余流量直连。
+
+将新文件提交并推送到 GitHub 后，在 Clash Verge 的目标订阅中打开订阅级扩展覆写配置，粘贴 `profiles/ai-hk.yaml` 的内容并保存。该配置会整体替换目标订阅的规则列表。
+
+后续修改香港规则时，编辑 `rules/ai-hk.yaml`，提交并推送即可。两份配置使用独立的规则缓存路径。

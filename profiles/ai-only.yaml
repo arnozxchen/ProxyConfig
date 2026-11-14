@@ -5,7 +5,7 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/YOUR_GITHUB_USER/YOUR_REPOSITORY/main/rules/ai-global.yaml
+    url: https://raw.githubusercontent.com/arnozxchen/ProxyConfig/main/rules/ai-global.yaml
     path: ./ruleset/ai-global.yaml
     interval: 86400
 
