@@ -255,63 +255,49 @@ payload:
   - DOMAIN-SUFFIX,genspark.ai
 
   # Google AI / Core [部分可用]
-  # 分流策略（2026-12-02） Google AI 组内服务统一走节点选择，包括 Gemini、Antigravity、AI Studio、NotebookLM、Flow、Jules 等。
-  # 地区可用性因产品而异，以下标记记录官方资料核实状态。
-  # 依据（2026-11-13） https://aistudio.google.com/docs/available-regions
+  # 分流策略（2026-12-03） 已移除香港可用的 Gemini 网页版、Flow、Jules 专属规则，以及已停用的 Opal 规则。
+  # 用户确认 Antigravity 在香港可用，其专属域名和进程规则也已移除。
+  # AI Studio / Gemini API、NotebookLM 等仍保留在节点选择；共用或归属不明的域名不按产品推断移除。
+  # 依据 https://support.google.com/gemini/answer/13575153
+  # 依据 https://support.google.com/flow/answer/16353544
+  # 依据 https://blog.google/innovation-and-ai/models-and-research/google-labs/jules/
+  # 依据 https://support.google.com/gemini/answer/16275805
+  # 依据 https://support.google.com/googleone/answer/14534406
+  # 依据 https://developers.google.com/opal/faq
+  # 依据 https://aistudio.google.com/docs/available-regions
   - DOMAIN-SUFFIX,ai.google.dev
   - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aistudio.google.com
-  - DOMAIN-SUFFIX,antigravity.google
-  - DOMAIN-SUFFIX,antigravity.google.com
-  - DOMAIN-SUFFIX,bard.google.com
   - DOMAIN-SUFFIX,deepmind.com
   - DOMAIN-SUFFIX,deepmind.google
-  - DOMAIN-SUFFIX,gemini.google
-  - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,generativeai.google
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
   - DOMAIN-SUFFIX,notebooklm.google
   - DOMAIN-SUFFIX,notebooklm.google.com
-  - PROCESS-NAME,Antigravity
-  - PROCESS-NAME,Antigravity.exe
-  - PROCESS-NAME,antigravity
 
   # Google AI / Third-Party [部分可用]
   - DOMAIN,alkalicore-pa.clients6.google.com
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
-  - DOMAIN,antigravity-pa.googleapis.com
-  - DOMAIN,antigravity.googleapis.com
   - DOMAIN,appsgenaiserver-pa.clients.google.com
   - DOMAIN,appsgenaiserver-pa.clients6.google.com
   - DOMAIN,appsgenaiserver-pa.googleapis.com
   - DOMAIN,cloudaicompanion.googleapis.com
   - DOMAIN,cloudcode-pa.googleapis.com
   - DOMAIN,daily-cloudcode-pa.googleapis.com
-  - DOMAIN,geminiweb-pa.clients.google.com
-  - DOMAIN,geminiweb-pa.clients6.google.com
   - DOMAIN,notebooklm-pa.googleapis.com
   - DOMAIN,notebooklm.googleapis.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN-SUFFIX,aicode.googleapis.com
   - DOMAIN-SUFFIX,aida.googleapis.com
   - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
-  - DOMAIN-SUFFIX,antigravity-unleash.goog
-  - DOMAIN-SUFFIX,flow.google
-  - DOMAIN-SUFFIX,flow.google.com
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
-  - DOMAIN-SUFFIX,gemini.gstatic.com
-  - DOMAIN-SUFFIX,jules.google
-  - DOMAIN-SUFFIX,jules.google.com
   - DOMAIN-SUFFIX,labs.google
   - DOMAIN-SUFFIX,labs.google.com
   - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
   - DOMAIN-SUFFIX,makersuite.google.com
   - DOMAIN-SUFFIX,notebook.google
   - DOMAIN-SUFFIX,notebook.google.com
-  - DOMAIN-SUFFIX,opal.google
-  - DOMAIN-SUFFIX,opal.google.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
-  - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
 
   # Groq / Core [待核实]

@@ -60,7 +60,7 @@ git push -u origin main
 
 ## 香港配置 ai-hk
 
-`rules/ai-hk.yaml` 基于原始 349 条规则，移除 Adobe Firefly、ElevenLabs、Perplexity、Poe、Hugging Face 和 Grammarly 的 15 条规则，保留 334 条规则。Google AI 组内服务统一走 `节点选择`，包括 Gemini、Antigravity、AI Studio、NotebookLM、Flow、Jules 等。文件内注释标明各组已核实的香港可用范围及待核实状态。两份规则文件可分别维护。
+`rules/ai-hk.yaml` 基于原始 349 条规则，移除 Adobe Firefly、ElevenLabs、Perplexity、Poe、Hugging Face 和 Grammarly 的 15 条规则，以及香港可用的 Gemini 网页版、Flow、Jules、Antigravity 专属规则和已停用的 Opal 规则，共移除 36 条，保留 313 条规则。Google AI 组内保留 AI Studio、Gemini API、NotebookLM 等规则，命中后走 `节点选择`。文件内注释标明各组已核实的香港可用范围及待核实状态。两份规则文件可分别维护。
 
 `profiles/ai-hk.yaml` 引用本仓库 main 分支的香港规则集。命中后走 `节点选择`，其余流量直连。
 
